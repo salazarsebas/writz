@@ -73,11 +73,11 @@ stellar contract invoke \
 
 | Field | Value |
 |---|---|
-| **Contract ID** | `CC2OZ3LG5U6RE3U7QC2R5QMID5GHQBE7QXTJQ4ZSTP5W73WDTKQPRW7E` |
+| **Contract ID** | `CCSTNW2AOFIN75GQKVBJSXBZCLXCWAGEPB5I22EH5N6Y3KEXK6EX4UNV` |
 | **WASM Hash** | `679af82a7441649a69bdba3be88bd8ce1f4d6e9693d96c2e50a6d2196a117e1b` |
 | **WASM Size** | 26,580 bytes |
-| **Init tx** | [`1502ecb851...`](https://stellar.expert/explorer/testnet/tx/1502ecb851bf6109a66b37ed3d6fb80406379e1af58e97360d8b426079a99bfc) |
-| **Deployed** | 2026-06-30 |
+| **Init tx** | [`a7f98fd889...`](https://stellar.expert/explorer/testnet/tx/a7f98fd88945618df031eee73a8fcbbd8238cfae54eb9353afc56d78b8f6bc6e) |
+| **Deployed** | 2026-07-02 |
 | **Interface** | `deposit`/`borrow`/`repay` carry `enc_note` (sealed recovery note, #18) |
 
 ### Configuration
@@ -97,7 +97,7 @@ stellar contract invoke \
 
 ```bash
 stellar contract invoke \
-  --id CC2OZ3LG5U6RE3U7QC2R5QMID5GHQBE7QXTJQ4ZSTP5W73WDTKQPRW7E \
+  --id CCSTNW2AOFIN75GQKVBJSXBZCLXCWAGEPB5I22EH5N6Y3KEXK6EX4UNV \
   --source writz-deployer \
   --network testnet \
   -- \
